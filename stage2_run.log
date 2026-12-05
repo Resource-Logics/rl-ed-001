@@ -1,0 +1,6 @@
+normal raw n 12 success 10 valid 6 false_success 4 status [0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0] costs [6048.03] max_balance 1800.0 median_ms 63.71 median_verify_ms 0.364
+normal verified n 12 success 12 valid 12 false_success 0 status [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] costs [6048.03] max_balance 4.547473508864641e-13 median_ms 85.22 median_verify_ms 0.37
+derated raw n 12 success 11 valid 6 false_success 5 status [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0] costs [6176.87] max_balance 1900.0 median_ms 27.03 median_verify_ms 0.354
+derated verified n 12 success 12 valid 12 false_success 0 status [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] costs [6176.87] max_balance 2.2737367544323206e-13 median_ms 34.61 median_verify_ms 0.361
+impossible raw n 12 success 0 valid 0 false_success 0 status [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] costs [] max_balance 0 median_ms 1.58 median_verify_ms 0.002
+impossible verified n 12 success 0 valid 0 false_success 0 status [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] costs [] max_balance 0 median_ms 1.57 median_verify_ms 0.002

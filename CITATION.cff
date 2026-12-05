@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this technical report if you use the experiments."
+title: "Constraint-Verified Industrial Energy Dispatch Under Numerical Stress"
+authors:
+  - name: Resource Logics
+version: 1.0.0
+date-released: 2026-12-05
+type: software
+abstract: "Synthetic LP and MILP dispatch benchmarks with independent feasibility verification; hybrid ERCOT-derived replay results are reported but source profile is withheld."

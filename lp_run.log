@@ -1,0 +1,24 @@
+normal 0 conventional accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 0 cost [5772.061, 5772.061, 5772.061, 5772.061, 5772.061, 5772.061] maxerr 0
+normal 0 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5772.061, 5772.061, 5772.061, 5772.061, 5772.061, 5772.061] maxerr 0
+normal 6 conventional accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 0 cost [5772.061, 5772.061, 5772.061, 5772.061, 5772.061, 5772.061] maxerr 0
+normal 6 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5772.061, 5772.061, 5772.061, 5772.061, 5772.061, 5772.061] maxerr 0
+normal 12 conventional accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+normal 12 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5772.061, 5772.061, 5772.061, 5772.061, 5772.061, 5772.061] maxerr 0
+normal 13 conventional accepted 0 false_success 6 status [0, 0, 0, 0, 0, 0] cert 0 cost [] maxerr 2200.0
+normal 13 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5772.061, 5772.061, 5772.061, 5772.061, 5772.061, 5772.061] maxerr 0
+equipment_derating 0 conventional accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 0 cost [5996.118, 5996.118, 5996.118, 5996.118, 5996.118, 5996.118] maxerr 0
+equipment_derating 0 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5996.118, 5996.118, 5996.118, 5996.118, 5996.118, 5996.118] maxerr 0
+equipment_derating 6 conventional accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 0 cost [5996.118, 5996.118, 5996.118, 5996.118, 5996.118, 5996.118] maxerr 0
+equipment_derating 6 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5996.118, 5996.118, 5996.118, 5996.118, 5996.118, 5996.118] maxerr 0
+equipment_derating 12 conventional accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+equipment_derating 12 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5996.118, 5996.118, 5996.118, 5996.118, 5996.118, 5996.118] maxerr 0
+equipment_derating 13 conventional accepted 0 false_success 6 status [0, 0, 0, 0, 0, 0] cert 0 cost [] maxerr 2200.0
+equipment_derating 13 verified accepted 6 false_success 0 status [0, 0, 0, 0, 0, 0] cert 6 cost [5996.118, 5996.118, 5996.118, 5996.118, 5996.118, 5996.118] maxerr 0
+infeasible 0 conventional accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+infeasible 0 verified accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+infeasible 6 conventional accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+infeasible 6 verified accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+infeasible 12 conventional accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+infeasible 12 verified accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+infeasible 13 conventional accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0
+infeasible 13 verified accepted 0 false_success 0 status [2, 2, 2, 2, 2, 2] cert 0 cost [] maxerr 0

@@ -1,0 +1,261 @@
+{
+  "scope": "fresh execution comparison; statuses, success flags, validator acceptance and LP certificate flags; no bitwise equivalence claim",
+  "experiments": [
+    {
+      "receipt": "dispatch_receipt.json",
+      "original_sha256": "41e591ba8df883765eb4d6069f55bfc211666a3d64ae6977883fbe9be3c82fc9",
+      "rerun_sha256": "886c76c2b45d6146c623a6e5c6b83c1b181bb0ce466a6dbd28a6b118973f432c",
+      "matches": 144,
+      "counts": [
+        {
+          "scenario": "equipment_derating",
+          "mode": "conventional",
+          "status": 0,
+          "success": true,
+          "validator_accept": false,
+          "count": 6
+        },
+        {
+          "scenario": "equipment_derating",
+          "mode": "conventional",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 12
+        },
+        {
+          "scenario": "equipment_derating",
+          "mode": "conventional",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 6
+        },
+        {
+          "scenario": "equipment_derating",
+          "mode": "verified",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 24
+        },
+        {
+          "scenario": "infeasible",
+          "mode": "conventional",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 24
+        },
+        {
+          "scenario": "infeasible",
+          "mode": "verified",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 24
+        },
+        {
+          "scenario": "normal",
+          "mode": "conventional",
+          "status": 0,
+          "success": true,
+          "validator_accept": false,
+          "count": 6
+        },
+        {
+          "scenario": "normal",
+          "mode": "conventional",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 12
+        },
+        {
+          "scenario": "normal",
+          "mode": "conventional",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 6
+        },
+        {
+          "scenario": "normal",
+          "mode": "verified",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 24
+        }
+      ]
+    },
+    {
+      "receipt": "stage2_receipt.json",
+      "original_sha256": "2e7db2a1a34b60690b017fdee6c6c45738353c7e5968e50392b190aeed33a97d",
+      "rerun_sha256": "f6c752d2efc5ac53bcc1112204946253f098fed8d69f196baa8735814a1e7ab1",
+      "matches": 72,
+      "counts": [
+        {
+          "scenario": "derated",
+          "mode": "raw",
+          "status": 0,
+          "success": true,
+          "validator_accept": false,
+          "count": 5
+        },
+        {
+          "scenario": "derated",
+          "mode": "raw",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 6
+        },
+        {
+          "scenario": "derated",
+          "mode": "raw",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 1
+        },
+        {
+          "scenario": "derated",
+          "mode": "verified",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 12
+        },
+        {
+          "scenario": "impossible",
+          "mode": "raw",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 12
+        },
+        {
+          "scenario": "impossible",
+          "mode": "verified",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 12
+        },
+        {
+          "scenario": "normal",
+          "mode": "raw",
+          "status": 0,
+          "success": true,
+          "validator_accept": false,
+          "count": 4
+        },
+        {
+          "scenario": "normal",
+          "mode": "raw",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 6
+        },
+        {
+          "scenario": "normal",
+          "mode": "raw",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 2
+        },
+        {
+          "scenario": "normal",
+          "mode": "verified",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "receipt": "ercot_replay_receipt.json",
+      "original_sha256": "59d4d2935c24f053c8e5da2216adb2e4e529f926fbbedc25da5e2b48521e9c32",
+      "rerun_sha256": "ebdb1aa867612f3cc58b8ef9cd4854e6e5887026790d6adc17c7c7e6f9cbe252",
+      "matches": 72,
+      "counts": [
+        {
+          "scenario": "derated",
+          "mode": "raw",
+          "status": 0,
+          "success": true,
+          "validator_accept": false,
+          "count": 3
+        },
+        {
+          "scenario": "derated",
+          "mode": "raw",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 9
+        },
+        {
+          "scenario": "derated",
+          "mode": "verified",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 12
+        },
+        {
+          "scenario": "impossible",
+          "mode": "raw",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 12
+        },
+        {
+          "scenario": "impossible",
+          "mode": "verified",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 12
+        },
+        {
+          "scenario": "normal",
+          "mode": "raw",
+          "status": 0,
+          "success": true,
+          "validator_accept": false,
+          "count": 4
+        },
+        {
+          "scenario": "normal",
+          "mode": "raw",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 6
+        },
+        {
+          "scenario": "normal",
+          "mode": "raw",
+          "status": 2,
+          "success": false,
+          "validator_accept": false,
+          "count": 2
+        },
+        {
+          "scenario": "normal",
+          "mode": "verified",
+          "status": 0,
+          "success": true,
+          "validator_accept": true,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}
